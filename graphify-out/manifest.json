@@ -1,0 +1,422 @@
+{
+  "AI Fleet Status Extension - Debug Report (2026-08-08).md": {
+    "mtime": 1786196118.9881244,
+    "ast_hash": "d78db738a130eaf2b3a152da93bb6b88",
+    "semantic_hash": ""
+  },
+  "AI Tools Monitor - sidebar redesign and 3 real bugs found.md": {
+    "mtime": 1785418899.0608099,
+    "ast_hash": "8d58389ba2c0d0ca02f82669dab42886",
+    "semantic_hash": ""
+  },
+  "Active Projects Index.md": {
+    "mtime": 1786198785.3247008,
+    "ast_hash": "d978e4e5b4f1e8de10f679b16c0bffa6",
+    "semantic_hash": ""
+  },
+  "Business Strategy Index.md": {
+    "mtime": 1784482458.6183891,
+    "ast_hash": "0986ac5a8d60b2bc5755b282f5c76083",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1785020626.2265773,
+    "ast_hash": "505bd777c1fbc3cf4cfc038f06f4254f",
+    "semantic_hash": ""
+  },
+  "Claude Campus Program - Research and Eligibility.md": {
+    "mtime": 1788524542.720618,
+    "ast_hash": "ea5aad358349526e98472b86bbccb078",
+    "semantic_hash": ""
+  },
+  "Claude Code - Auralis Phase 1-4B build.md": {
+    "mtime": 1789884240.1484423,
+    "ast_hash": "65be60b91f6c401367e954e5674730ea",
+    "semantic_hash": ""
+  },
+  "Claude Code - Continuing a long session. Context you need- === C.md": {
+    "mtime": 1786866699.6243868,
+    "ast_hash": "83bb202fb18efa584672b206d9b3ead3",
+    "semantic_hash": ""
+  },
+  "Claude Code - FBC Arena Website Polish Session.md": {
+    "mtime": 1786792926.290096,
+    "ast_hash": "a3310cc9930306a080657d6dd3c84508",
+    "semantic_hash": ""
+  },
+  "Claude Code - Here's what I want you to do- scan my whole second.md": {
+    "mtime": 1789225249.537677,
+    "ast_hash": "dd8cfd1a7265ee98500809823c1177d8",
+    "semantic_hash": ""
+  },
+  "Claude Code - I have likely connected my D drive, the Shubh VM d.md": {
+    "mtime": 1789883989.6872194,
+    "ast_hash": "24a8ba2f36088046132561087132a47a",
+    "semantic_hash": ""
+  },
+  "Claude Code - I want you to- 1. Scan each and every skill file,.md": {
+    "mtime": 1789304579.7470737,
+    "ast_hash": "6b6640de515d10bf7cbb616281438d15",
+    "semantic_hash": ""
+  },
+  "Claude Code - RAG system overhaul, Qwen chat UI, VPS updates, Agent Reach, RAG+vault health check 2026-08-07.md": {
+    "mtime": 1786210320.5496602,
+    "ast_hash": "86785953902900c8848154cbed0cabda",
+    "semantic_hash": ""
+  },
+  "Claude Code - https---github.com-GreyDGL-PentestGPT i want you t.md": {
+    "mtime": 1787975868.2358081,
+    "ast_hash": "ed78a551ef4cc27f024a7275a9f48ce7",
+    "semantic_hash": ""
+  },
+  "Claude Code - i want you to wokr on the -ai fleet status- vs cod.md": {
+    "mtime": 1786196135.840458,
+    "ast_hash": "fc62a31027e63ffb7462e4f28054adaf",
+    "semantic_hash": ""
+  },
+  "Claude Code - no i want it to be like the ai tools monitor to co.md": {
+    "mtime": 1786149093.543713,
+    "ast_hash": "72fce8a92acf8d3ec21df157323270ad",
+    "semantic_hash": ""
+  },
+  "Claude Code - ok do a health check for yourself and fix anything.md": {
+    "mtime": 1786197477.3212855,
+    "ast_hash": "8b373b6cf03ec3799bd6bc47f54ae2f9",
+    "semantic_hash": ""
+  },
+  "Claude Code - ok i want you to set up this https---github.com-ca.md": {
+    "mtime": 1787954270.965144,
+    "ast_hash": "4e89bf1ec6599f8ce465a1651020dd2b",
+    "semantic_hash": ""
+  },
+  "Claude Code - ok lets start the work on the mobile version of th.md": {
+    "mtime": 1787389517.768677,
+    "ast_hash": "74faae72e68596ba06b0d065390a112b",
+    "semantic_hash": ""
+  },
+  "Claude Code - ok so i want you to analyse this handoff report, a.md": {
+    "mtime": 1787389486.0049124,
+    "ast_hash": "c0b4bc5fe22b402fa80957d624292752",
+    "semantic_hash": ""
+  },
+  "Claude Code - so we have almost ran out of our credits of gcloud.md": {
+    "mtime": 1788215017.4475727,
+    "ast_hash": "51bb80ae074ee8670cf7804ff914d9da",
+    "semantic_hash": ""
+  },
+  "Claude Code - strat the dev server of fbc website which we worke.md": {
+    "mtime": 1787198294.7853777,
+    "ast_hash": "8a36e503e707a80ed2936db93b8f6418",
+    "semantic_hash": ""
+  },
+  "Claude Code - use multi ai framework and do a deep scanning. rev.md": {
+    "mtime": 1786780776.757792,
+    "ast_hash": "8a5b40a2621d4f8af2a725366ed4057a",
+    "semantic_hash": ""
+  },
+  "Cold Outreach Playbook.md": {
+    "mtime": 1784482480.3934047,
+    "ast_hash": "7d47a790490627f82154d0b72d3a6435",
+    "semantic_hash": ""
+  },
+  "Development Environment Index.md": {
+    "mtime": 1784482527.250285,
+    "ast_hash": "1f040366d48b7a47e2d2aa84871c5abe",
+    "semantic_hash": ""
+  },
+  "Graphify.md": {
+    "mtime": 1784482537.9080698,
+    "ast_hash": "6c9c6a0e3c2863c7239389a170741a4b",
+    "semantic_hash": ""
+  },
+  "Gym Web Dev Agency Strategy.md": {
+    "mtime": 1785020633.375751,
+    "ast_hash": "de0ae68a63fb06be31d5c613893ab29d",
+    "semantic_hash": ""
+  },
+  "Lead Generation System.md": {
+    "mtime": 1786198751.5180542,
+    "ast_hash": "bb5a23d06053e29143328dfc87bab7fe",
+    "semantic_hash": ""
+  },
+  "Matthis Garnier Portfolio - Reference Site Deep Dive.md": {
+    "mtime": 1785577510.1307795,
+    "ast_hash": "a4b0369f3636b915f45f03e611b5b17a",
+    "semantic_hash": ""
+  },
+  "Multi Ai Framework.md": {
+    "mtime": 1789245878.0759683,
+    "ast_hash": "d16b76f485ba546cd24a0dc9f3a0255e",
+    "semantic_hash": ""
+  },
+  "Multi-tenant-RAG.md": {
+    "mtime": 1788882902.1986706,
+    "ast_hash": "b1414e5cee2bd0240d9ec4b3f4708fe9",
+    "semantic_hash": ""
+  },
+  "OpenAI + Anthropic Careers - Full Eligibility Scan.md": {
+    "mtime": 1788516056.4587536,
+    "ast_hash": "19136b73711c9cf255fed2e05243a116",
+    "semantic_hash": ""
+  },
+  "OpenAI Emerging Talent Programs - Research and Eligibility.md": {
+    "mtime": 1788516056.399981,
+    "ast_hash": "7bdd6d098ebb2e63494c78053f3f9762",
+    "semantic_hash": ""
+  },
+  "Oracle VPS State.md": {
+    "mtime": 1786195712.7890446,
+    "ast_hash": "115873b782834e98a7ef7478c938af00",
+    "semantic_hash": ""
+  },
+  "Portfolio Website Project - Research Phase 1.md": {
+    "mtime": 1785579125.2157533,
+    "ast_hash": "279d87a1ead4271b3cdc518d0827f90c",
+    "semantic_hash": ""
+  },
+  "Projects/Cortex Brain.md": {
+    "mtime": 1785020705.6283424,
+    "ast_hash": "7ec093c54364853ac6e8dc317cfe3f66",
+    "semantic_hash": ""
+  },
+  "Projects/FBC Arena.md": {
+    "mtime": 1786091814.7612207,
+    "ast_hash": "3f1b0cfef531f3cd527802b42bf0cc75",
+    "semantic_hash": ""
+  },
+  "Projects/Fit Body Club 3D Demo Website.md": {
+    "mtime": 1785020705.6283424,
+    "ast_hash": "4629b7a8326c67c6fd751e6a55ea7d52",
+    "semantic_hash": ""
+  },
+  "Projects/Gym Template.md": {
+    "mtime": 1785020705.634132,
+    "ast_hash": "744220d6606dd02d8964389b8d37b18d",
+    "semantic_hash": ""
+  },
+  "Projects/Iron Dynasty Gym.md": {
+    "mtime": 1785020705.634132,
+    "ast_hash": "2b7d6afa7b130f806d41f4efe9a50d00",
+    "semantic_hash": ""
+  },
+  "Projects/Lead Gen System.md": {
+    "mtime": 1785020705.634132,
+    "ast_hash": "33c99ac9c9ccdd735e1a68cba8c8d1f2",
+    "semantic_hash": ""
+  },
+  "Projects/Myra Clinic.md": {
+    "mtime": 1785391632.5517128,
+    "ast_hash": "f5c7125ecca55d12e45c15168b11fbaa",
+    "semantic_hash": ""
+  },
+  "Projects/Portfolio.md": {
+    "mtime": 1785020705.6361947,
+    "ast_hash": "89501339d3e3670c1ad1f371eb0d9e51",
+    "semantic_hash": ""
+  },
+  "Projects/Sparkclean.md": {
+    "mtime": 1785020705.6361947,
+    "ast_hash": "e19f7c7b4adc8d5ea8ecd6e1eae3deb7",
+    "semantic_hash": ""
+  },
+  "Projects/VPS Control.md": {
+    "mtime": 1786198763.8299491,
+    "ast_hash": "29619d2412cf24d4c266afcd353f1340",
+    "semantic_hash": ""
+  },
+  "RAG system deep research - autoresearch, industry comparison, reorg plan.md": {
+    "mtime": 1785422307.9882197,
+    "ast_hash": "00f46b113da58006951193be0dfad938",
+    "semantic_hash": ""
+  },
+  "Resources/Breathify Netlify.md": {
+    "mtime": 1785022047.0302367,
+    "ast_hash": "8a0324673349c456a048fc4b4eb2740c",
+    "semantic_hash": ""
+  },
+  "Resources/Data Folder.md": {
+    "mtime": 1785020654.7645721,
+    "ast_hash": "406d1794c49720fd2b6bd689ea1f8a7a",
+    "semantic_hash": ""
+  },
+  "Resources/Demphe (DanpheEMR).md": {
+    "mtime": 1785020654.8007562,
+    "ast_hash": "6b1a5e7820450630e00e28c94206cc84",
+    "semantic_hash": ""
+  },
+  "Resources/Dev Eyecare Website.md": {
+    "mtime": 1785020654.8279653,
+    "ast_hash": "0059770e555fcabcf906a99168e30b00",
+    "semantic_hash": ""
+  },
+  "Resources/Gauri Fitness Program.md": {
+    "mtime": 1785020654.853597,
+    "ast_hash": "5d7bdd11e3493ddca9a9178bf42f10d5",
+    "semantic_hash": ""
+  },
+  "Resources/Personal Rules.md": {
+    "mtime": 1785020654.8811307,
+    "ast_hash": "2a4ba2fc19bb178f8f4eafed0b632a34",
+    "semantic_hash": ""
+  },
+  "Resources/Scrapper.md": {
+    "mtime": 1785020654.9074006,
+    "ast_hash": "2d0bdddde26eee8a679aee92eab597d1",
+    "semantic_hash": ""
+  },
+  "Resources/Seema Work.md": {
+    "mtime": 1785020654.9361286,
+    "ast_hash": "b96d3300502a0fd010c6952c3a03f842",
+    "semantic_hash": ""
+  },
+  "Resources/Shubh Project.md": {
+    "mtime": 1785020654.9689074,
+    "ast_hash": "221372f4a8b54cac2671c820811499b1",
+    "semantic_hash": ""
+  },
+  "Second Brain Index.md": {
+    "mtime": 1785020642.566941,
+    "ast_hash": "8e72fe74192349033a540a2e3479e28b",
+    "semantic_hash": ""
+  },
+  "Shubh Saxena - Bio Data and Achievements.md": {
+    "mtime": 1785577535.6495593,
+    "ast_hash": "862d053629dc942b12b43f152ccf5932",
+    "semantic_hash": ""
+  },
+  "Shubh Saxena - Complete Context for AI (Codex Onboarding).md": {
+    "mtime": 1785865620.9439087,
+    "ast_hash": "67941b4d9bd4adf14a7dae58b30322fd",
+    "semantic_hash": ""
+  },
+  "Shubh Saxena - Old Portfolio Content.md": {
+    "mtime": 1785577553.6738243,
+    "ast_hash": "98e0bdd2c726328c828ab93e52fbde16",
+    "semantic_hash": ""
+  },
+  "Summer 2027 Internships - Master Eligibility Synthesis.md": {
+    "mtime": 1788534558.936329,
+    "ast_hash": "f1bb577a8ccfec616d51c947c09a2f2a",
+    "semantic_hash": ""
+  },
+  "Summer2027 detail - ai_labs_and_chatter.md": {
+    "mtime": 1788527511.5198305,
+    "ast_hash": "702fd26d781be351dda5c96cc86712c5",
+    "semantic_hash": ""
+  },
+  "Summer2027 detail - google.md": {
+    "mtime": 1788527511.4121566,
+    "ast_hash": "2b6b765a5013a4a12abf74a4feb9b647",
+    "semantic_hash": ""
+  },
+  "Summer2027 detail - india_market.md": {
+    "mtime": 1788527511.5544498,
+    "ast_hash": "7759a854bb2edafb481496f45c5b60b5",
+    "semantic_hash": ""
+  },
+  "Summer2027 detail - nasa_and_lists.md": {
+    "mtime": 1788527511.4514933,
+    "ast_hash": "aaeff58dedf55088d76c221a04eaba05",
+    "semantic_hash": ""
+  },
+  "Summer2027 detail - us_bigtech.md": {
+    "mtime": 1788527511.4873948,
+    "ast_hash": "8e9441f4733c1098f2a40ed7b4132bdd",
+    "semantic_hash": ""
+  },
+  "TCS iON Remote Internship - Full Report.md": {
+    "mtime": 1788535987.4723425,
+    "ast_hash": "0f71894c1f8231f7794c78f5fae50a88",
+    "semantic_hash": ""
+  },
+  "Taskmarket Agent Setup - Wallet Created.md": {
+    "mtime": 1785496579.5228572,
+    "ast_hash": "8a1707349ce7e94989994fe473fa55f8",
+    "semantic_hash": ""
+  },
+  "TechExpo - TrustShield AI Problem Statement.md": {
+    "mtime": 1789226950.1188176,
+    "ast_hash": "e676edcf2517d7eaa31c9e435cde8aa0",
+    "semantic_hash": ""
+  },
+  "TechExpo - TrustShield AI Team Explainer.md": {
+    "mtime": 1789226947.0272515,
+    "ast_hash": "10d7b450331b44e35b0130c097ce9af3",
+    "semantic_hash": ""
+  },
+  "Tool Stack Index.md": {
+    "mtime": 1784482519.3628044,
+    "ast_hash": "fa84f17e198a93a786b6e4cadcb4d86f",
+    "semantic_hash": ""
+  },
+  "Traycer comparison - is multi-ai-framework a copy.md": {
+    "mtime": 1785440644.6878893,
+    "ast_hash": "4af171bec1497fe2b8a37ef8b936500c",
+    "semantic_hash": ""
+  },
+  "VPS Hermes Sessions/SESSION-PROGRESS.md": {
+    "mtime": 1789880310.286896,
+    "ast_hash": "e536ff8eaa25e05dc248b2a483d608ec",
+    "semantic_hash": ""
+  },
+  "VPS Hermes Sessions/v40-domain-overview-rebuild.md": {
+    "mtime": 1789880308.3442087,
+    "ast_hash": "1c8313fa79fb62e3b77b6d625bde5724",
+    "semantic_hash": ""
+  },
+  "VPS Hermes Sessions/v41-fidelity-verification.md": {
+    "mtime": 1789880312.6530252,
+    "ast_hash": "260acd8153505b5b0a3e3406de846ceb",
+    "semantic_hash": ""
+  },
+  "VPS Hermes Sessions/v42-per-domain-cards.md": {
+    "mtime": 1789880307.0132034,
+    "ast_hash": "65a65b6b9d5913a6fac88fb3a58244b0",
+    "semantic_hash": ""
+  },
+  "VPS Hermes Sessions/v43-empty-state-darkmode.md": {
+    "mtime": 1789880314.9696178,
+    "ast_hash": "4ea04bbd6a8f0bc48cc3c79bd23fb790",
+    "semantic_hash": ""
+  },
+  "VPS Hermes Sessions/v44-real-domains-endpoint.md": {
+    "mtime": 1789880313.806494,
+    "ast_hash": "e5c5ba34faf790c7d5db9cf4aaeff443",
+    "semantic_hash": ""
+  },
+  "VPS Hermes Sessions/v45-service-panels-real.md": {
+    "mtime": 1789880311.457162,
+    "ast_hash": "500ef9eb659c0ebc18800fec4bb2de6d",
+    "semantic_hash": ""
+  },
+  "VPS Hermes Sessions/v48-sidebar-fidelity-profilesubscription.md": {
+    "mtime": 1789880316.145494,
+    "ast_hash": "cc32f78d32efb5aaa0dd43de786524e1",
+    "semantic_hash": ""
+  },
+  "What Can I Apply To Today - Sept 2026.md": {
+    "mtime": 1788534700.0753062,
+    "ast_hash": "ad7bb8a3500e931b58d38dfe50cc53c1",
+    "semantic_hash": ""
+  },
+  "archive/session-logs/Claude Code - @-C--Users-shubh-complete_handoff_report.md-.md": {
+    "mtime": 1787200704.1286373,
+    "ast_hash": "e476835d7270b6602c8862cb1aaaf019",
+    "semantic_hash": ""
+  },
+  "archive/session-logs/Claude Code - FBC Arena Debugging and Animations Session 2026-08-06.md": {
+    "mtime": 1786092286.8291223,
+    "ast_hash": "32796656b3cd22a457c2fe49d19a9d36",
+    "semantic_hash": ""
+  },
+  "archive/session-logs/Claude Code - check your memory for work to do in shubh user.md": {
+    "mtime": 1785575647.3691103,
+    "ast_hash": "cacdeef334c1d8efad996ab7b3f52d7a",
+    "semantic_hash": ""
+  },
+  "awesome-design-md research - VoltAgent DESIGN.md resource.md": {
+    "mtime": 1785440662.7841134,
+    "ast_hash": "191695e2c6842abd70f7dea83f58ff04",
+    "semantic_hash": ""
+  }
+}
